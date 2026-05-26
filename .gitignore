@@ -1,0 +1,48 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Env files
+.env
+.env.*
+
+# Build outputs
+out/
+target/
+build/
+dist/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Archives/installers
+*.zip
+*.tar
+*.gz
+
+# Java / Spring (if applicable)
+*.class
+
+# Node (if any microservices use it)
+node_modules/
+
+# Python (if any services use it)
+__pycache__/
+venv/
+
+# Old / backup / unused modules
+revision/
+cache-service/
+microservices_old/
+infrastructure_old/
+
+# CDK output
+cdk.out/
+infrastructure_latest/cdk.out/
+infrastructure_latest/localstack-deploy.sh

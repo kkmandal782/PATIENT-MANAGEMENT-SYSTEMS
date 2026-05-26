@@ -1,0 +1,10 @@
+## Here we are going to specify the configuration for prometheus instance that is going to run inside the docker.
+
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: 'patient-service'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: ['patient-service:4000']
